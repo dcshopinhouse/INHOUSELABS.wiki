@@ -23,7 +23,7 @@ _**The world of web3 (just like any new world) is full of scammers, unsafe bots,
 _**NEVER give away your wallet private keys or seed phrases. IN-HOUSE Labs will never ask for this information.**_
 _**Discord is littered with people / bots who will message you (via DMs or potentially post in our server) with harmful links. Be careful what links you click.**_
 
-Introduce Yourself
+**Introduce Yourself**
 
 Some fun things to do on Discord:
 
@@ -34,7 +34,7 @@ Some fun things to do on Discord:
 
 We want this DAO to be a platform where non web3 natives have a chance to learn about the world while working in fashion! We have content and events planned that will help your learning journey, so be sure to stay updated!
 
-**Tools Overview **
+**Tools Overview**
 
 Here at IH Labs we use a few different tools to facilitate operations and discourse amongst the community.  These are the tools you should know about and need to work successfully in the community:
 

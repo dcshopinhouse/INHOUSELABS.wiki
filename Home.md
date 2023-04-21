@@ -1,1 +1,1 @@
-Welcome to the INHOUSELABS wiki!
+Welcome to the IN-HOUSE LABS wiki!
